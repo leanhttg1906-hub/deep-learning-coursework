@@ -14,5 +14,16 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local test suite (excluded from git)
+# Local test suite & legacy report artifacts (excluded from git)
 tests/
+notebook/Topic8_Full_Report.ipynb
+outputs/figures/01_eda_target_overview.png
+outputs/figures/01_eda_correlations_splits.png
+outputs/figures/01_transformer_training_progress.png
+outputs/figures/01_transformer_error_analysis.png
+outputs/figures/02_lstm_training_progress.png
+outputs/figures/02_lstm_error_analysis.png
+outputs/figures/02_model_comparison_bars.png
+outputs/figures/02_transformer_vs_lstm_curves.png
+outputs/figures/02_attention_multihead_grid.png
+outputs/figures/02_attention_regime_and_casestudy.png
