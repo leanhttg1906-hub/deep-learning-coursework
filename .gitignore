@@ -13,3 +13,6 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local test suite (excluded from git)
+tests/
